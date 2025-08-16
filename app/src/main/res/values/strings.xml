@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">The Cleaner</string>
+    <string name="accessibility_service_description">Allows The Cleaner to automatically navigate Settings and clear app caches to free up storage space.</string>
+    <string name="permission_required">Permission Required</string>
+    <string name="storage_permission_message">This app needs storage permission to analyze and clean files.</string>
+    <string name="accessibility_permission_message">Enable accessibility service to automatically clear app caches.</string>
+    <string name="scan_complete">Scan complete</string>
+    <string name="cache_cleared">Cache cleared successfully</string>
+    <string name="junk_files_deleted">Junk files deleted</string>
+    <string name="error_occurred">An error occurred</string>
+</resources>
